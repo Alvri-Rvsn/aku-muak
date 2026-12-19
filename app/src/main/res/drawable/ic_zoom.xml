@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tombol zoom: garis tengah = titik netral. Atas = zoom in, bawah = zoom out. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#33FFFFFF" />
+            <stroke android:width="2dp" android:color="#66FFFFFF" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item android:gravity="center_vertical|fill_horizontal" android:left="8dp" android:right="8dp">
+        <shape android:shape="rectangle">
+            <size android:height="2dp" />
+            <solid android:color="#99FFFFFF" />
+        </shape>
+    </item>
+</layer-list>
